@@ -128,4 +128,4 @@ A J Institute of Engineering and Technology, Mangaluru
 
 ### GitHub Repository
 
-[[AURA-HEAL – Cloud Infrastructure Monitoring and Self-Healing Demo](https://github.com/sharanyakulal17/Aura-Heal)](https://github.com/sharanyakulal17/Aura-Heal)
+(https://github.com/sharanyakulal17/Aura-Heal)
