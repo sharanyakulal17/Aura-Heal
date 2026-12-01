@@ -119,6 +119,7 @@ Visit [http://127.0.0.1:5001/](http://127.0.0.1:5001/) to open the dashboard. Th
 ### Authors
 ### Ananya|Pranam Shetty|Sharanya|Vilas Raj
 Department of computer Science and Engineering(Artificial Intelligence and Machine Learning)
+
 A J Institute of Engineering and Technology, Mangaluru
 
 ### Project Guide: Dr. Pradeep Udupa
